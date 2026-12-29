@@ -1,0 +1,18 @@
+==================================================
+   HER WEDDING STORY - TAX INVOICE
+==================================================
+Invoice #00002   Date: 2026-12-28 21:08:34
+Customer: Sofiya  Phone: 8828300909
+--------------------------------------------------
+Diamond Dew                 1 x  14500.00 =   14500.00
+Crimson Empress             1 x  29000.00 =   29000.00
+Blush Whisper               1 x  65000.00 =   65000.00
+Marigold Glow               1 x  11500.00 =   11500.00
+Olive Garden                1 x  18500.00 =   18500.00
+Starlit Sequin              1 x  20000.00 =   20000.00
+--------------------------------------------------
+Subtotal:  158500.00
+GST 12%:    19020.00
+TOTAL:     177520.00
+Payment: UPI
+Thank you for choosing us!
